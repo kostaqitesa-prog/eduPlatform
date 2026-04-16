@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EduPlatform</title>
+ 
+  <link rel="stylesheet" href="styles.css">
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="hero">
+  <div class="hero-left">
+    <h1>Learn Anytime</h1>
+  </div>
+
+  
+
+<nav class="navbar">
+  <div class="logo" onclick="goHome()">🎓 EduPlatform</div>
+
+  <div class="nav-links" id="navLinks">
+   
+  </div>
+</nav>
+
+
+<aside id="sidebar" class="sidebar hidden">
+  <h3>📚 My Courses</h3>
+  <ul id="enrolledList"></ul>
+</aside>
+
+
+<main id="app"></main>
+
+<div id="authModal" class="modal hidden">
+  <div class="modal-content">
+
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h2 id="modalTitle">Login</h2>
+      <span onclick="closeAuth()" style="cursor:pointer;">❌</span>
+    </div>
+
+    <input id="email" placeholder="Email">
+    <input id="password" placeholder="Password" type="password">
+
+    <button onclick="handleAuth()">Continue</button>
+
+    <p onclick="toggleAuth()">Don't have account? Sign Up</p>
+  </div>
+</div>
+
+
+
+<div id="profileModal" class="modal hidden">
+  <div class="modal-content">
+
+    <div style="display:flex; justify-content:space-between;">
+      <h2>👤 Profile</h2>
+      <span onclick="closeProfile()" style="cursor:pointer;">❌</span>
+    </div>
+
+    <input id="phone" placeholder="Phone Number">
+    <input id="age" placeholder="Age">
+    <input id="avatar" placeholder="Avatar URL">
+
+    <button onclick="saveProfile()">Save Profile</button>
+  </div>
+</div>
+
+    
+
+<script src="app.js"></script>
+</body>
+</html>
